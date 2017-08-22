@@ -1,5 +1,10 @@
 This article shows you how to run the Quantum Experience Jupyter notebook using IBM Data Science Experience (datascience.ibm.com). For this article, we will use the following notebook example: http://ibm.biz/qxonIBMDSX 
 
+### Prerequisites:
+* You need to signup for the [IBM Data Science Experience](https://datascience.ibm.com/), 
+* **Tip:** It is often convenient to just use an IBM ID for signing up. If you do not have one already, [create it first](https://www.ibm.com/account/us-en/signup/register.html?a=ZTdhOWU4MmQtOTA1MC00).
+* You also need an account for [IBM Quantum Experience](https://quantumexperience.ng.bluemix.net/qx/community). You can optionally use the IBM ID here as well. This account is required so that you can connect to the API using an  **'API TOKEN**'. More information on how to get your API token can be found towards the end of this article. See the the section "Getting your API token" 
+. 
 1. Logon to [IBM Data Science Experience](https://datascience.ibm.com/) with your IBMID.
 
    [[https://github.com/sathayen/qiskit-sdk-py/blob/master/images/images_for_wiki/ds1.png|DSX home]]
@@ -21,8 +26,16 @@ This article shows you how to run the Quantum Experience Jupyter notebook using 
 
    [[https://github.com/sathayen/qiskit-sdk-py/blob/master/images/images_for_wiki/ds6.png]]
 
-5. In the notebook, make sure to update your API token in the first code cell
+5. In the notebook, make sure to update your API token in the first code cell. **If you do not know how to get your API token, see the section "Getting your API token'.**
 
    [[https://github.com/sathayen/qiskit-sdk-py/blob/master/images/images_for_wiki/ds7.png]]
 
 6. That's all! You are now ready to run your Jupyter notebook. Start by executing the first code cell. 
+
+### Getting your API token
+The API access token allows you to connect to the IBM Quantum Experience API. Here is how you can obtain this personal API access token.
+1. If you do not have an account for IBM Q experience yet, sign up for one by following the instructions .
+Login to IBM Q experience.
+2. Click on your username that is displayed near the top right corner, and select My Account
+3. The My Account page has a section called Personal Access Token . Just copy the token displayed there.
+4. Update the value of QX_API_TOKEN in the first code cell with this API token you just copied in previous step.
