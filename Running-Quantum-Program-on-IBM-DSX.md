@@ -1,9 +1,9 @@
 This article shows you how to run the Quantum Experience Jupyter notebook using IBM Data Science Experience (datascience.ibm.com). For this article, we will use the following notebook example: http://ibm.biz/qxonIBMDSX 
 ***
 ### Prerequisites:
-* You need to signup for the [IBM Data Science Experience](https://datascience.ibm.com/), 
-* **Tip:** It is often convenient to just use an IBM ID for signing up. If you do not have one already, [create it first](https://www.ibm.com/account/us-en/signup/register.html?a=ZTdhOWU4MmQtOTA1MC00).
-* You also need an account for [IBM Quantum Experience](https://quantumexperience.ng.bluemix.net/qx/community). You can optionally use the IBM ID here as well. This account is required so that you can connect to the API using an  **'API TOKEN**'. More information on how to get your API token can be found towards the end of this article. See the the section "Getting your API token" 
+* You need to signup for the [IBM Data Science Experience](https://datascience.ibm.com/)
+* _Tip:_ It is often convenient to just use an IBM ID for signing up. If you do not have one already, [create it first](https://www.ibm.com/account/us-en/signup/register.html?a=ZTdhOWU4MmQtOTA1MC00).
+* You also need an account for [IBM Quantum Experience](https://quantumexperience.ng.bluemix.net/qx/community). You can optionally use the IBM ID here as well. This account is required so that you can connect to the API using an _'API TOKEN'_.  See the section "Getting your API token" for more information on how to get your API token
 ***
 ### Steps
 1. Logon to [IBM Data Science Experience](https://datascience.ibm.com/) with your IBMID.
