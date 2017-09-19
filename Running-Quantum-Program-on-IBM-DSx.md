@@ -1,4 +1,4 @@
-This article shows you how to run the Quantum Experience Jupyter notebook using IBM Data Science Experience (datascience.ibm.com). For this article, we will use the following notebook example: http://ibm.biz/qxonIBMDSX 
+This article shows you how to run the Quantum Experience Jupyter notebook using [IBM Data Science Experience](https://datascience.ibm.com) (DSx). For this article, we will use the following notebook example: http://ibm.biz/qxonIBMDSX 
 ***
 ### Prerequisites:
 * You need to signup for the [IBM Data Science Experience](https://datascience.ibm.com/)
