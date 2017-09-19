@@ -40,3 +40,4 @@ Login to IBM Q experience.
 2. Click on your username that is displayed near the top right corner, and select My Account
 3. The My Account page has a section called Personal Access Token . Just copy the token displayed there.
 4. Update the value of QX_API_TOKEN in the first code cell with this API token you just copied in previous step.
+**IMPORTANT NOTE:** Before sharing a notebook with someone, MAKE SURE TO REMOVE your API token from the notebook. Alternatively, you can modify the code in the first cell of the example and separately create and save `Qconfig.py` file with the API token. That way, the API token will always remain hidden inside the `Qconfig.py` file.
