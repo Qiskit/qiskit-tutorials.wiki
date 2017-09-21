@@ -8,9 +8,7 @@ Prerequisites
 + You need to signup for the `IBM Data Science Experience <https://datascience.ibm.com/>`__. 
   **Tip:** It is often convenient to just use an IBM ID for signing up. If you do not have one already, `create it first <https://www.ibm.com/account/us-en/signup/register.html?a=ZTdhOWU4MmQtOTA1MC00>`__.
 
-+ You also need an account for `IBM Quantum Experience <https://quantumexperience.ng.bluemix.net/qx/community>`__.
-
-+ You can optionally use the IBM ID here as well. This account is required so that you can connect to the API using an **'API TOKEN'**. See the section **"Getting your API token"** in this article, for more information. 
++ You also need an account for `IBM Quantum Experience <https://quantumexperience.ng.bluemix.net/qx/community>`__... You can optionally use the IBM ID here as well. This account is required so that you can connect to the API using an **'API TOKEN'**. See the section **"Getting your API token"** in this article, for more information. 
 
 Steps 
 ======
