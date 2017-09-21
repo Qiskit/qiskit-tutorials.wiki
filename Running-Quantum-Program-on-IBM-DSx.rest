@@ -32,17 +32,16 @@ If this is the first time you are using IBM Data Science Experience, wait for ab
 3. In the ``Create new notebook`` screen, enter the URL as http://ibm.biz/qxonIBMDSX . (Alternatively, you can enter your own QX notebook URL OR load it from local storage OR start an empty notebook.)
 
 .. image:: images/ds5.png
-|
+
 4. Click 'Create notebook' button near the bottom right.
-|
+
 .. image:: images/ds6.png
-|
-5. In the notebook, make sure to update your API token in the first code
-   cell. **If you do not know how to get your API token, see the section
-   "Getting your API token'.**
-|
+
+5. In the notebook, make sure to update your API token in the first code cell. 
+   **If you do not know how to get your API token, see the section "Getting your API token'.**
+
 .. image:: images/ds7.png
-|
+
 6.  That's all! You are now ready to run your Jupyter notebook. Start by
     executing the first code cell. \*\*\* ### Getting your API token The
     API access token allows you to connect to the IBM Quantum Experience
