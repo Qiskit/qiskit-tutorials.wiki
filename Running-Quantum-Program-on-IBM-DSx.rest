@@ -41,9 +41,11 @@ If this is the first time you are using IBM Data Science Experience, wait for ab
 .. image:: images/ds7.png
 
 6.  That's all! You are now ready to run your Jupyter notebook. Start by
-    executing the first code cell. \*\*\* ### Getting your API token The
-    API access token allows you to connect to the IBM Quantum Experience
-    API. Here is how you can obtain this personal API access token.
+    executing the first code cell. 
+
+Getting your API token 
+-----------------------
+The API access token allows you to connect to the IBM Quantum Experience API. Here is how you can obtain this personal API access token:
 |
 7.  If you do not have an account for IBM Q experience yet, sign up for
     one by following the instructions . Login to IBM Q experience.
