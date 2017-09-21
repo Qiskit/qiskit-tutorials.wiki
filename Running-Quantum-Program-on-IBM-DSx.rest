@@ -20,9 +20,6 @@ Experience <https://datascience.ibm.com/>`__ with your IBMID.
 
 .. image:: images/ds1.png
 
-[[https://github.com/sathayen/qiskit-sdk-py/blob/master/images/images\_for\_wiki/ds1.png\|DSX
-home]] \* 
-
 You will be asked to confirm the IBM id. Click to continue...
 
 .. image:: images/ds2.png
@@ -33,24 +30,24 @@ You will be asked to confirm the IBM id. Click to continue...
 2. Once your account is set, you will see the data science experience
    dashboard. Click on ``Create New->Notebook``
 
-[[https://github.com/sathayen/qiskit-sdk-py/blob/master/images/images\_for\_wiki/ds4.png]]
+.. image:: images/ds4.png
 
 3. In the ``Create new notebook`` screen, enter the URL as
    http://ibm.biz/qxonIBMDSX . (Alternatively, you can enter your own QX
    notebook URL OR load it from local storage OR start an empty
    notebook.)
 
-[[https://github.com/sathayen/qiskit-sdk-py/blob/master/images/images\_for\_wiki/ds5.png]]
+.. image:: images/ds5.png
 
 4. Click 'Create notebook' button near the bottom right.
 
-[[https://github.com/sathayen/qiskit-sdk-py/blob/master/images/images\_for\_wiki/ds6.png]]
+.. image:: images/ds6.png
 
 5. In the notebook, make sure to update your API token in the first code
    cell. **If you do not know how to get your API token, see the section
    "Getting your API token'.**
 
-[[https://github.com/sathayen/qiskit-sdk-py/blob/master/images/images\_for\_wiki/ds7.png]]
+.. image:: images/ds7.png
 
 6.  That's all! You are now ready to run your Jupyter notebook. Start by
     executing the first code cell. \*\*\* ### Getting your API token The
