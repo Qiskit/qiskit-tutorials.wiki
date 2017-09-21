@@ -46,7 +46,7 @@ If this is the first time you are using IBM Data Science Experience, wait for ab
 Getting your API token 
 -----------------------
 The API access token allows you to connect to the IBM Quantum Experience API. Here is how you can obtain this personal API access token:
-|
+
 7.  If you do not have an account for IBM Q experience yet, sign up for
     one by following the instructions . Login to IBM Q experience.
 |
