@@ -25,8 +25,9 @@ You will be asked to confirm the IBM id. Click to continue...
     :align: center
 
 If this is the first time you are using IBM Data Science Experience, wait for about 2 minutes while it sets up your account.
+
 |
-|
+
 2. Once your account is set, you will see the data science experience
    dashboard. Click on ``Create New->Notebook``
 
