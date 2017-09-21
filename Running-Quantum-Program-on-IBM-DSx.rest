@@ -30,7 +30,7 @@ If this is the first time you are using IBM Data Science Experience, wait for ab
    dashboard. Click on ``Create New->Notebook``
 
 .. image:: images/ds4.png
-   :align: right|
+   :align: right
 3. In the ``Create new notebook`` screen, enter the URL as http://ibm.biz/qxonIBMDSX . (Alternatively, you can enter your own QX notebook URL OR load it from local storage OR start an empty notebook.)
 
 .. image:: images/ds5.png
