@@ -1,0 +1,73 @@
+Welcome to the qiskit-tutorial wiki!
+====================================
+
+Troubleshooting
+---------------
+
+- **A tutorial is not working on my system**
+
+  Please make sure that:
+
+  1. Your versions of the tutorials and the SDK match (ie. if using the ``stable``
+     tutorials, you are using the ``stable`` release of the SDK). You can find
+     more information about the repository convention below.
+  2. If the tutorial uses an online backend, ensure that you have setup your
+     Quantum Experience API token accordingly in the ``Qconfig.py`` file.
+  3. The issue has not been reported already - check this wiki page for common
+     issues that might be relevant.
+
+- **A tutorial that uses an online backend fails after** ``Q_program.execute()``.
+
+  Depending on the complexity of the quantum program and other factors, such as
+  the amount of users trying to access a particular online backend and the length
+  of the queue, some backend calls might *timeout* during your run.
+
+  If the output of a ``Q_program.execute()`` cell displays lines similar to:
+
+  ```
+  status = RUNNING (10 seconds)
+  status = RUNNING (20 seconds)
+  ...
+  status = RUNNING (230 seconds)
+  status = RUNNING (240 seconds)
+  ```
+
+  and the last value (240) is the same as the ``timeout`` parameter for the
+  ``Q_program.execute(..., timeout=240)`` call, please try using a higher
+  value for the parameter, or executing the tutorial at a different time.
+
+- **A tutorial that uses an online backend fails with a 400 error**.
+
+  Some online backends might be temporarily unavailable. If you encounter a
+  error that reports a 400 HTTP code, please try executing the tutorial again
+  at a later time, as it might be a temporary availability issue.
+
+Repository convention
+---------------------
+
+- **What is the difference between the** ``stable`` **and** ``master`` **branches**?
+
+  The repository is structured in two branches:
+
+  -  ``stable``: contains tutorials that are compatible with the latest stable
+     version of the SDK (ie. the one installed with ``pip install qiskit``).
+  -  ``master``: contains tutorials that are compatible with the latest development
+     version of the SDK (ie. the one installed using
+     ``git clone https://github.com/QISKit/qiskit-sdk-py.git``).
+
+- **What branch should I use**?
+
+  In general, using the ``stable`` branch is recommended, as it benefits from a more
+  stable and tested environment, along with making it easy to install the SDK.
+
+  However, you might use ``master`` if the tutorial you are interested in (or the one
+  you are creating) requires some "bleeding edge" features that run only with the
+  development branch of the SDK. In that case, please be aware that you will need to
+  clone the `SDK repository <https://github.com/QISKit/qiskit-sdk-py>`__ in order to
+  be able to use those features.
+
+- **How can I tell which branch I'm using**?
+
+  If unsure, you can execute ``git branch`` on the folder where you have the tutorials
+  installed. The branch with a ``*`` in front is the one currently installed in your
+  system.
