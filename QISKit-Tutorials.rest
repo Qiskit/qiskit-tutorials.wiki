@@ -1,6 +1,12 @@
 Welcome to the qiskit-tutorial wiki!
 ====================================
 
+[IMPORTANT] The Order of the Qubits
+-----------------------------------
+Please note that in the real devices and simulators, the qubits are numbered from right-to-left. That is, if a measurement on a five-qubit real device (or, simulator) gives the result "00101", this means `q[0]=1`, `q[1]=0`, `q[2]=1`, `q[3]=0`, and `q[4]=0`. The ordering from right-to-left is different from the usual ordering used in the [IBM Q Experience tutorial](https://quantumexperience.ng.bluemix.net/qx/tutorial?sectionId=full-user-guide&page=003-Multiple_Qubits_Gates_and_Entangled_States~2F041-Multiple_Qubits), where the qubits are ordered from left-to-right.
+
+The ordering of the qubits is also mentioned [here](https://nbviewer.jupyter.org/github/QISKit/qiskit-tutorial/blob/stable/1_introduction/quantum_gates_and_linear_algebra.ipynb). Notice that the unitary matrices that represent the gates can be different due to the ordering.  
+
 Troubleshooting
 ---------------
 
