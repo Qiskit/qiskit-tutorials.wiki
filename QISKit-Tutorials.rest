@@ -42,6 +42,31 @@ Troubleshooting
   error that reports a 400 HTTP code, please try executing the tutorial again
   at a later time, as it might be a temporary availability issue.
 
+- **A problem when permuting the output of measurement on real devices**.
+
+  There are reports that the real-device backends do not give the correct permutation of measurements.
+  This is the issue here: https://github.com/QISKit/qiskit-sdk-py/issues/2
+  
+  For example with the following QASM, the output should be "00010" on the 5-qubit real-device backend.  
+  ```
+  OPENQASM 2.0;
+  include "qelib1.inc";
+  qreg q[5];
+  creg c[5];
+
+  x q[2];
+  measure q[0] -> c[0];
+  measure q[1] -> c[2];
+  measure q[2] -> c[1];
+  ```
+
+  The simulator gives the correct answer but when the above QASM is executed on the real devices, 
+  the answer is "00100", which is as if no permutation is applied and therefore is wrong. 
+  We are working to correct the problem with the next release of QISKit. 
+  The current workaround is to manually apply the permutation in the python code instead of 
+  relying on the QASM file. 
+
+
 Repository convention
 ---------------------
 
