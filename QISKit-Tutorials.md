@@ -72,34 +72,3 @@ Troubleshooting
   We are working to correct the problem with the next release of QISKit. 
   The current workaround is to manually apply the permutation in the python code instead of 
   relying on the QASM file. 
-
-
-Repository convention
----------------------
-
-- **What is the difference between the** ``stable`` **and** ``master`` **branches**?
-
-  The repository is structured in two branches:
-
-  -  ``stable``: contains tutorials that are compatible with the latest stable
-     version of the SDK (ie. the one installed with ``pip install qiskit``).
-  -  ``master``: contains tutorials that are compatible with the latest development
-     version of the SDK (ie. the one installed using
-     ``git clone https://github.com/QISKit/qiskit-sdk-py.git``).
-
-- **What branch should I use**?
-
-  In general, using the ``stable`` branch is recommended, as it benefits from a more
-  stable and tested environment, along with making it easy to install the SDK.
-
-  However, you might use ``master`` if the tutorial you are interested in (or the one
-  you are creating) requires some "bleeding edge" features that run only with the
-  development branch of the SDK. In that case, please be aware that you will need to
-  clone the `SDK repository <https://github.com/QISKit/qiskit-sdk-py>`__ in order to
-  be able to use those features.
-
-- **How can I tell which branch I'm using**?
-
-  If unsure, you can execute ``git branch`` on the folder where you have the tutorials
-  installed. The branch with a ``*`` in front is the one currently installed in your
-  system.
