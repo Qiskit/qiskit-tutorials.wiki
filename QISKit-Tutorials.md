@@ -20,3 +20,21 @@ Troubleshooting
      Quantum Experience API token accordingly in the ``Qconfig.py`` file.
   3. The issue has not been reported already - check this wiki page for common
      issues that might be relevant.
+
+  Some of the tutorial notebooks do not work with the latest qiskit. In that case, you can create a conda environment that uses older qiskit, say, version 0.4.15 by running `conda create env -f QISKitenvOld.yml` where the `QISKitenvOld.yml` contains the following lines:
+```
+name: QISKitenvOld
+dependencies:
+- python=3
+- pip
+- notebook
+- scipy
+- pip:
+  - qiskit==0.4.15
+```
+  You can then install the `QISKitenvOld` kernel into jupyter notebook by running:
+```
+ipython kernel install --name QISKitenvOld --user
+```
+  After that, when running the notebook change the kernel to `QISKitenvOld` to use the older version of qiskit.
+  
