@@ -21,6 +21,8 @@ Troubleshooting
   3. The issue has not been reported already - check this wiki page for common
      issues that might be relevant.
 
+- **Running tutorials with older version of qiskit**
+
   Some of the tutorial notebooks do not work with the latest qiskit. In that case, you can create a conda environment that uses older qiskit, say, version 0.4.15 by running `conda create env -f QISKitenvOld.yml` where the `QISKitenvOld.yml` contains the following lines:
 ```
 name: QISKitenvOld
