@@ -11,6 +11,32 @@ The ordering of the qubits is also mentioned [here](https://nbviewer.jupyter.org
 Troubleshooting
 ---------------
 
+- **Errors when following the [installation steps](https://github.com/Qiskit/qiskit-tutorial/blob/master/INSTALL.md)**
+
+There are several known issues that relate with the version of python installed and its libraries which are required by qiskit-aqua and qiskit-terra. If your OS is Ubuntu Linux, you may want to check the solution [here](https://github.com/Qiskit/qiskit-tutorial/issues/244). A quick fix that requires fixing the versions of python and its libraries is by creating a yml file (to replace the `QISKitenv.yml`) whose content is as below: 
+```
+name: Qiskitenv
+channels:
+- conda-forge
+- anaconda
+dependencies:
+- python 3.6.*
+- pip 18.0
+- notebook 5.6.*
+- scipy 1.1.*
+- cvxopt 1.2.*
+- scikit-learn 0.19.*
+- cython 0.28.*
+- matplotlib 2.2.*
+- sympy 1.2
+- pillow 5.2.*
+- pip:
+  - qiskit
+  - qiskit-aqua
+  - qiskit-aqua-chemistry
+```
+You can then proceed with the [installation steps](https://github.com/Qiskit/qiskit-tutorial/blob/master/INSTALL.md) by replacing `QISKitenv.yml` with the new `Qiskitenv.yml`.  
+
 - **A tutorial is not working on my system**
 
   Please make sure that:
