@@ -131,8 +131,7 @@
 	|-- &nbsp; <a &nbsp; href="https://github.com/Qiskit/qiskit-tutorial/blob/master/README.md">README.md</a><br>
 	|-- &nbsp; <a &nbsp; href="https://github.com/Qiskit/qiskit-tutorial/blob/master/apt.txt">apt.txt</a><br>
 	|-- &nbsp; <a &nbsp; href="https://github.com/Qiskit/qiskit-tutorial/blob/master/environment.yml">environment.yml</a><br>
-	|-- &nbsp; <a &nbsp; href="https://github.com/Qiskit/qiskit-tutorial/blob/master/index.ipynb">index.ipynb</a><br>
-	`-- &nbsp; <a &nbsp; href="https://github.com/Qiskit/qiskit-tutorial/blob/master/pbcopy">pbcopy</a><br>
+	`-- &nbsp; <a &nbsp; href="https://github.com/Qiskit/qiskit-tutorial/blob/master/index.ipynb">index.ipynb</a><br>
 	<br><br>
 	</p>
 	<hr>
