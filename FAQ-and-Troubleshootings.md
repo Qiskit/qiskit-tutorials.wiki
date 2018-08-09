@@ -13,7 +13,7 @@ Troubleshooting
 
 - **Errors when following the [installation steps](https://github.com/Qiskit/qiskit-tutorial/blob/master/INSTALL.md)**
 
-There are several known issues that relate with the version of python installed and its libraries which are required by qiskit-aqua and qiskit-terra. If your OS is Ubuntu Linux, you may want to check the solution [here](https://github.com/Qiskit/qiskit-tutorial/issues/244). A quick fix that requires fixing the versions of python and its libraries is by creating a yml file (to replace the `QISKitenv.yml`) whose content is as below: 
+There are several known issues that relate with the version of python installed and its libraries which are required by qiskit-aqua and qiskit-terra. If your OS is Ubuntu Linux, you may want to check the solution [here](https://github.com/Qiskit/qiskit-tutorial/issues/244). A quick fix that requires fixing the versions of python and its libraries is by creating a yml file (to replace the `QISKitenv.yml`) whose content is as below. 
 ```
 name: Qiskitenv
 channels:
