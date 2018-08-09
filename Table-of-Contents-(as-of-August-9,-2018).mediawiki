@@ -1,4 +1,5 @@
-<a &nbsp; href="https://github.com/Qiskit/qiskit-tutorial/blob/master">https://github.com/Qiskit/qiskit-tutorial/blob/master</a><br>
+	<h1>Directory &nbsp; Tree</h1><p>
+	<a &nbsp; href="https://github.com/Qiskit/qiskit-tutorial/blob/master">https://github.com/Qiskit/qiskit-tutorial/blob/master</a><br>
 	|-- &nbsp; <a &nbsp; href="https://github.com/Qiskit/qiskit-tutorial/blob/master/hello_world/">hello_world</a><br>
 	| &nbsp;  &nbsp;  &nbsp; |-- &nbsp; <a &nbsp; href="https://github.com/Qiskit/qiskit-tutorial/blob/master/hello_world/laurel_or_yanny_audio_files/">laurel_or_yanny_audio_files</a><br>
 	| &nbsp;  &nbsp;  &nbsp; | &nbsp;  &nbsp;  &nbsp; `-- &nbsp; <a &nbsp; href="https://github.com/Qiskit/qiskit-tutorial/blob/master/hello_world/laurel_or_yanny_audio_files/README.md">README.md</a><br>
@@ -96,7 +97,6 @@
 	| &nbsp;  &nbsp;  &nbsp; | &nbsp;  &nbsp;  &nbsp; | &nbsp;  &nbsp;  &nbsp; |-- &nbsp; <a &nbsp; href="https://github.com/Qiskit/qiskit-tutorial/blob/master/appendix/teach_me_qiskit_2018/quantum_machine_learning/3_SVM/">3_SVM</a><br>
 	| &nbsp;  &nbsp;  &nbsp; | &nbsp;  &nbsp;  &nbsp; | &nbsp;  &nbsp;  &nbsp; | &nbsp;  &nbsp;  &nbsp; `-- &nbsp; <a &nbsp; href="https://github.com/Qiskit/qiskit-tutorial/blob/master/appendix/teach_me_qiskit_2018/quantum_machine_learning/3_SVM/Quantum%20Support%20Vector%20Machine.ipynb">Quantum &nbsp; Support &nbsp; Vector &nbsp; Machine.ipynb</a><br>
 	| &nbsp;  &nbsp;  &nbsp; | &nbsp;  &nbsp;  &nbsp; | &nbsp;  &nbsp;  &nbsp; |-- &nbsp; <a &nbsp; href="https://github.com/Qiskit/qiskit-tutorial/blob/master/appendix/teach_me_qiskit_2018/quantum_machine_learning/utils/">utils</a><br>
-	| &nbsp;  &nbsp;  &nbsp; | &nbsp;  &nbsp;  &nbsp; | &nbsp;  &nbsp;  &nbsp; | &nbsp;  &nbsp;  &nbsp; |-- &nbsp; <a &nbsp; href="https://github.com/Qiskit/qiskit-tutorial/blob/master/appendix/teach_me_qiskit_2018/quantum_machine_learning/utils/__init__.py">__init__.py</a><br>
 	| &nbsp;  &nbsp;  &nbsp; | &nbsp;  &nbsp;  &nbsp; | &nbsp;  &nbsp;  &nbsp; | &nbsp;  &nbsp;  &nbsp; |-- &nbsp; <a &nbsp; href="https://github.com/Qiskit/qiskit-tutorial/blob/master/appendix/teach_me_qiskit_2018/quantum_machine_learning/utils/rerun_version.py">rerun_version.py</a><br>
 	| &nbsp;  &nbsp;  &nbsp; | &nbsp;  &nbsp;  &nbsp; | &nbsp;  &nbsp;  &nbsp; | &nbsp;  &nbsp;  &nbsp; `-- &nbsp; <a &nbsp; href="https://github.com/Qiskit/qiskit-tutorial/blob/master/appendix/teach_me_qiskit_2018/quantum_machine_learning/utils/version.py">version.py</a><br>
 	| &nbsp;  &nbsp;  &nbsp; | &nbsp;  &nbsp;  &nbsp; | &nbsp;  &nbsp;  &nbsp; |-- &nbsp; <a &nbsp; href="https://github.com/Qiskit/qiskit-tutorial/blob/master/appendix/teach_me_qiskit_2018/quantum_machine_learning/QISKIT%20for%20quantum%20machine%20learning.ipynb">QISKIT &nbsp; for &nbsp; quantum &nbsp; machine &nbsp; learning.ipynb</a><br>
@@ -119,10 +119,8 @@
 	| &nbsp;  &nbsp;  &nbsp; |-- &nbsp; <a &nbsp; href="https://github.com/Qiskit/qiskit-tutorial/blob/master/appendix/README.ipynb">README.ipynb</a><br>
 	| &nbsp;  &nbsp;  &nbsp; `-- &nbsp; <a &nbsp; href="https://github.com/Qiskit/qiskit-tutorial/blob/master/appendix/README.md">README.md</a><br>
 	|-- &nbsp; <a &nbsp; href="https://github.com/Qiskit/qiskit-tutorial/blob/master/utils/">utils</a><br>
-	| &nbsp;  &nbsp;  &nbsp; |-- &nbsp; <a &nbsp; href="https://github.com/Qiskit/qiskit-tutorial/blob/master/utils/test/">test</a><br>
-	| &nbsp;  &nbsp;  &nbsp; | &nbsp;  &nbsp;  &nbsp; |-- &nbsp; <a &nbsp; href="https://github.com/Qiskit/qiskit-tutorial/blob/master/utils/test/__init__.py">__init__.py</a><br>
-	| &nbsp;  &nbsp;  &nbsp; | &nbsp;  &nbsp;  &nbsp; `-- &nbsp; <a &nbsp; href="https://github.com/Qiskit/qiskit-tutorial/blob/master/utils/test/test_tutorials.py">test_tutorials.py</a><br>
-	| &nbsp;  &nbsp;  &nbsp; `-- &nbsp; <a &nbsp; href="https://github.com/Qiskit/qiskit-tutorial/blob/master/utils/__init__.py">__init__.py</a><br>
+	| &nbsp;  &nbsp;  &nbsp; `-- &nbsp; <a &nbsp; href="https://github.com/Qiskit/qiskit-tutorial/blob/master/utils/test/">test</a><br>
+	| &nbsp;  &nbsp;  &nbsp; &nbsp;&nbsp;&nbsp; &nbsp; `-- &nbsp; <a &nbsp; href="https://github.com/Qiskit/qiskit-tutorial/blob/master/utils/test/test_tutorials.py">test_tutorials.py</a><br>
 	|-- &nbsp; <a &nbsp; href="https://github.com/Qiskit/qiskit-tutorial/blob/master/CODEOWNERS">CODEOWNERS</a><br>
 	|-- &nbsp; <a &nbsp; href="https://github.com/Qiskit/qiskit-tutorial/blob/master/CONTRIBUTORS.md">CONTRIBUTORS.md</a><br>
 	|-- &nbsp; <a &nbsp; href="https://github.com/Qiskit/qiskit-tutorial/blob/master/DSX.ipynb">DSX.ipynb</a><br>
@@ -136,3 +134,7 @@
 	|-- &nbsp; <a &nbsp; href="https://github.com/Qiskit/qiskit-tutorial/blob/master/index.ipynb">index.ipynb</a><br>
 	`-- &nbsp; <a &nbsp; href="https://github.com/Qiskit/qiskit-tutorial/blob/master/pbcopy">pbcopy</a><br>
 	<br><br>
+	</p>
+	<hr>
+</body>
+
