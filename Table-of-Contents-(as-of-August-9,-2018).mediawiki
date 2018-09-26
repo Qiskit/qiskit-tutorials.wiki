@@ -1,5 +1,4 @@
-<body>
-	<h1>Directory Tree</h1><p>
+<p>
 	<a href="https://github.com/Qiskit/qiskit-tutorial/blob/master">https://github.com/Qiskit/qiskit-tutorial/blob/master</a><br>
 	|-- <a href="https://github.com/Qiskit/qiskit-tutorial/blob/master/appendix/">appendix</a><br>
 	|   |-- <a href="https://github.com/Qiskit/qiskit-tutorial/blob/master/appendix/advanced_qiskit/">advanced_qiskit</a><br>
@@ -144,4 +143,3 @@
 	<br><br>
 	</p>
 	
-</body>
